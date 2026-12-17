@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="robots" content="noindex, nofollow">
+
+    <title>Fernando y Patricia</title>
+
+    <style>
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background: #fdf7eb;
+            color: #536b50;
+            font-family: Georgia, serif;
+            text-align: center;
+        }
+
+        a {
+            color: #536b50;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Fernando & Patricia</h1>
+    <p>15 de mayo de 2027</p>
+    <p>Abriendo nuestra invitación...</p>
+
+    <!-- MODIFICAR ÚNICAMENTE LA URL DE ESTE ENLACE -->
+    <a id="destino"
+       href="https://joseacarmo17.github.io/WebInvitacion/">
+        Abrir invitación
+    </a>
+
+    <script>
+        const destino = document.getElementById("destino").href;
+        window.location.replace(destino);
+    </script>
+
+</body>
+</html>
